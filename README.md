@@ -1,3 +1,2 @@
 # Proyecto-Sin-Nombre
-Sepa
-lol
+Descripción de un source para un videojuego.
