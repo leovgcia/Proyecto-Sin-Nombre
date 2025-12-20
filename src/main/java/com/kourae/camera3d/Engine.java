@@ -50,6 +50,14 @@ public class Engine {
             camera.strafeRight(speed);
             System.out.println("D - Derecha | Pos: (" + camera.getX() + ", " + camera.getY() + ", " + camera.getZ() + ")");
         }
+        if (keyboard.q()) {
+            camera.moveUp(speed);
+            System.out.println("Q - Subir | Pos: (" + camera.getX() + ", " + camera.getY() + ", " + camera.getZ() + ")");
+        }
+        if (keyboard.e()) {
+            camera.moveDown(speed);
+            System.out.println("E - Bajar | Pos: (" + camera.getX() + ", " + camera.getY() + ", " + camera.getZ() + ")");
+        }
         if (mouse.dx() != 0 || mouse.dy() != 0) {
             camera.rotate(
                 (float) -mouse.dy() * 0.1f,

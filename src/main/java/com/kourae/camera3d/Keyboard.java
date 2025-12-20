@@ -11,8 +11,14 @@ public final class Keyboard {
     public boolean a() { return isDown(GLFW_KEY_A); }
     public boolean s() { return isDown(GLFW_KEY_S); }
     public boolean d() { return isDown(GLFW_KEY_D); }
-    public boolean space() { return isDown(GLFW_KEY_SPACE); }
-    public boolean shift() { return isDown(GLFW_KEY_LEFT_SHIFT); }
+    //q será para subir
+    public boolean q() { 
+        return isDown(GLFW_KEY_Q); 
+    }
+    // e será para bajar
+    public boolean e() { 
+        return isDown(GLFW_KEY_E); 
+    }
     public boolean esc() {
         return isDown(GLFW_KEY_ESCAPE); 
     }

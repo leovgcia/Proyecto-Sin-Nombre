@@ -26,6 +26,15 @@ public class Camera {
         x += distance * Math.cos(Math.toRadians(yaw));
         z += distance * Math.sin(Math.toRadians(yaw));
     }
+
+    public void moveUp(float distance) {
+        y += distance;
+    }
+
+    public void moveDown(float distance) {
+        y -= distance;
+        if (y < 1.6f) y = 1.6f; // Para no hundirse
+    }
     public void rotate(float pitchDelta, float yawDelta) {
         pitch += pitchDelta;
         yaw += yawDelta;

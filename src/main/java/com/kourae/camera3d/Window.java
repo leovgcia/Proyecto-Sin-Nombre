@@ -4,8 +4,8 @@ import static org.lwjgl.opengl.GL11.*;
 import org.lwjgl.opengl.GL;
 public class Window {
     private long window;
-    private int width = 800;
-    private int height = 600;
+    private int width = 500;
+    private int height = 500;
     public long getHandle() {
         return window;
     }
@@ -17,7 +17,9 @@ public class Window {
         }
         glfwWindowHint(GLFW_VISIBLE, GLFW_FALSE);
         window = glfwCreateWindow(width, height, "Camera3D", 0, 0);
-        if (window == 0) {throw new RuntimeException("No se pudo crear la ventana");}
+        if (window == 0) {
+            throw new RuntimeException("No se pudo crear la ventana");
+        }
         glfwMakeContextCurrent(window);
         GL.createCapabilities();
         glEnable(GL_DEPTH_TEST);

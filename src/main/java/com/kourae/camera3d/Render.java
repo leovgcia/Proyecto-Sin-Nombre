@@ -10,17 +10,18 @@ public class Render {
         glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
         glLoadIdentity();
         camera.applyView();
-        drawGrid();
+        //siempre pasar un valor entero múltiplo de 2
+        drawGrid(4);
         drawCubes();
     }
-    private void drawGrid() {
+    private void drawGrid(int size) {
         glColor3f(0.3f, 0.3f, 0.3f);
         glBegin(GL_LINES);
-        for (int i = -10; i <= 10; i++) {
-            glVertex3f(i, 0, -10);
-            glVertex3f(i, 0, 10);
-            glVertex3f(-10, 0, i);
-            glVertex3f(10, 0, i);
+        for (int i = -size; i <= size; i++) {
+            glVertex3f(i, 0, -size);
+            glVertex3f(i, 0, size);
+            glVertex3f(-size, 0, i);
+            glVertex3f(size, 0, i);
         }
         glEnd();
     }
